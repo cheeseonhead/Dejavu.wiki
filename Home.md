@@ -8,4 +8,4 @@
 
 [Cathedral of the Deep](Cathedral-of-the-Deep)
 
-[Farron's Keep](Farrons-Keep)
+[Farron's Keep](Farron's-Keep)
