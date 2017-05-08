@@ -1,1 +1,1 @@
-[Firelink]()
+[Firelink](Firelink)
