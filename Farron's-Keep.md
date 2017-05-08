@@ -8,9 +8,13 @@
   - [Fire 3](#fire-3)
   - [Shrine](#shrine-2)
   - [Keep Ruins](#keep-ruins-1)
+  - [Keep](#keep)
+  - [Shrine](#shrine-3)
+  - [Farron Keep Perimeter](#farron-keep-perimeter)
+  - [Shrine](#shrine-4)
+  - [Road of Sacrifices](#road-of-sacrifices)
 
 <!-- TOC END -->
-
 
 # Farron's Keep
 ## Shrine
@@ -135,3 +139,52 @@
 1. Lizard
 1. Back to elevator, back to the main door
 
+## Keep
+1. Grab shriving Stone
+1. Go left up don't jump down to right
+1. Enter doorway to the right
+1. Bonfire
+1. Go down the stairs
+1. Kill Lizard
+1. Open shortcut
+1. Grab Great Maigc Weapon
+1. Go back where came from, drop down to the left
+1. Grab atonement
+1. Grab Hollow gem
+1. Bone Shrine
+
+## Shrine
+1. Give Ashes, tell her
+1. Astora+5
+1. Travel to shrine again
+1. Talk to sirris
+1. e-23
+1. Farron Keep Perimeter
+
+## Farron Keep Perimeter
+1. Summon Londor Pale Shade
+1. Exit building
+1. Grab ember
+1. Grab pellet
+1. Send Shade home
+1. Summon Gotthard
+1. Send him home
+1. Eat Green blossom
+1. Use Lightning buff
+1. Kill Abyss Watchers
+1. Shrine
+
+## Shrine
+1. Offer to throne
+1. Talk to hawkwood
+1. Reload
+1. Exit the shrine to the grave
+1. Grab Hawkwood's Shield
+1. Buy Havel's ring from kiln
+1. e-24
+1. Road of Sacrifices
+
+## Road of Sacrifices
+1. Up to the giant
+1. Grab the hawkring
+1. Bone Shrine
