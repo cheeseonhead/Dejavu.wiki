@@ -1,1 +1,1 @@
-Welcome to the Dejavu wiki!
+[Firelink]()
