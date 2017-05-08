@@ -7,3 +7,5 @@
 [Road of Sacrifices](Road-of-Sacrifices)
 
 [Cathedral of the Deep](Cathedral-of-the-Deep)
+
+[Farron's Keep](Farrons-Keep)
