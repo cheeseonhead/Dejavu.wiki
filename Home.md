@@ -1,6 +1,6 @@
 [Firelink](Firelink)
 
-[High Wall of Lothric](High Wall of Lothric)
+[High Wall of Lothric](High_Wall_of_Lothric)
 
 [Undead Settlement](Undead Settlement)
 
