@@ -61,7 +61,7 @@
 1. Reinforce Estus
 1. Give Sage's Coal
 1. Buy shortbow from Gerat
-1. Buy Some Large Arrow
+1. Buy Some Arrow
 1. Buy Dagger
 1. Upgrade Shortbow once
 1. Keep Ruins
@@ -111,8 +111,7 @@
 
 ## Shrine
 1. Give scrolls to magician
-1. Upgrade Estus
-1. Upgrade fire longsword
+1. fire longsword + 3
 1. Burn boneshard
 1. Keep Ruins
 
@@ -130,8 +129,9 @@
 1. Grab ember
 1. Grab another ember
 1. Go to the right of tower, jump down
-1. Kill three Lizards
+1. Kill 2 Lizards
 1. Grab lightning spear
 1. Grab Dragon Shield
 1. Lizard
 1. Back to elevator, back to the main door
+
