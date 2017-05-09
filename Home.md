@@ -11,3 +11,5 @@
 [Farron's Keep](Farron's-Keep)
 
 [Catacombs of Carthus](Catacombs-of-Carthus)
+
+[Smouldering Lake](Smouldering-Lake)
