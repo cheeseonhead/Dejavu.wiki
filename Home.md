@@ -9,3 +9,5 @@
 [Cathedral of the Deep](Cathedral-of-the-Deep)
 
 [Farron's Keep](Farron's-Keep)
+
+[Catacombs of Carthus](Catacombs-of-Carthus)
