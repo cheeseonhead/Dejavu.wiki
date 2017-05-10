@@ -11,7 +11,8 @@
 1. Enter catacomb where demon is
 1. Make mimic fight demon
 1. Go down stairs
-1. Grab soul x2
+1. Grab LTS
+1. Grab soul 
 1. Go down more stairs
 1. Grab Blindfold
 1. Go past bonfire, quit and reload
@@ -82,6 +83,7 @@
 1. Backtrack, enter door on right near entrance
 1. Turn right down the stairs
 1. Kill Big rat
+1. Invis Wall on left
 1. Open chest for LTS
 1. Invis wall behind
 1. Grab Izalith Staff
