@@ -44,13 +44,3 @@
 1. Kill thrall, open the door
 1. Exit door grab shield
 1. Go back to the bridge
-
-## Across the bridge Mad Covenant
-1. Take the right path
-1. Go to ceiling across the ladder, Firebombs
-1. Plank shield, talk to cage man
-1. Climb ladder
-1. Bone on roof
-1. Jump off to the safe cage man
-1. Carefully walk on to rock, knock the body, grab the item
-1. Climb into the cage
