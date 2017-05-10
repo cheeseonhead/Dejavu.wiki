@@ -54,12 +54,3 @@
 1. Jump off to the safe cage man
 1. Carefully walk on to rock, knock the body, grab the item
 1. Climb into the cage
-
-## Cenote
-1. Talk to the guy
-1. Homeward to Shrine
-
-## Firelink Shrine
-1. GIve bone to gerat
-1. Reinforce Flask
-1. Go to undead settlement
