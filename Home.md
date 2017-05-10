@@ -13,3 +13,5 @@
 [Catacombs of Carthus](Catacombs-of-Carthus)
 
 [Smouldering Lake](Smouldering-Lake)
+
+[Irithyll](Irithyll)
