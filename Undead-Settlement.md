@@ -21,7 +21,6 @@
 1. Faith - 12, Strength - 14, Intelligence - 10
 1. Die once more
 1. Talk to girl, buy Londor Braille Divine Tome
-1. Astora Raw
 
 ## Undead Settlement
 1. Enter room, item from hanging body
