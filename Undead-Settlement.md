@@ -50,3 +50,7 @@
 1. Go to ceiling across the ladder, Firebombs
 1. Plank shield, talk to cage man
 1. Climb ladder
+1. Bone on roof
+1. Jump off to the safe cage man
+1. Carefully walk on to rock, knock the body, grab the item
+1. Climb into the cage
