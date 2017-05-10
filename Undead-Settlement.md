@@ -37,3 +37,10 @@
 1. Shoot body from tree, grab Kukri
 1. Jump off the ledge, deal with 3 enemies
 1. TS on porch
+
+## Across the bridge barn
+1. Go across the bridge
+1. Kill enemies in stables + Soul
+1. Kill thrall, open the door
+1. Exit door grab shield
+1. Go back to the bridge
