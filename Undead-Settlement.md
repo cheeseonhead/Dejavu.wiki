@@ -53,4 +53,3 @@
 1. Bone on roof
 1. Jump off to the safe cage man
 1. Carefully walk on to rock, knock the body, grab the item
-1. Climb into the cage
