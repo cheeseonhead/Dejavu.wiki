@@ -63,9 +63,3 @@
 1. GIve bone to gerat
 1. Reinforce Flask
 1. Go to undead settlement
-
-## Undead settlement
-1. Go across the bridge, out the door
-1. Jump off near end of white stone bridge to right
-1. TS under bridge
-1. Cliff Underside bonfire
