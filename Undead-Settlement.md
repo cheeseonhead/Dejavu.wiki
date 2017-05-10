@@ -69,12 +69,3 @@
 1. Jump off near end of white stone bridge to right
 1. TS under bridge
 1. Cliff Underside bonfire
-
-## Cliff Underside - Roof
-1. Out towards cliff, turn right, then turn right
-1. Shoot body grab item
-1. Up stairs pass through little shack
-1. Kill two guys
-1. Kill one more on other tower
-1. Talk to pyro guy
-1. Hand axe around corner
