@@ -44,3 +44,37 @@
 1. Kill thrall, open the door
 1. Exit door grab shield
 1. Go back to the bridge
+
+## Across the bridge Mad Covenant
+1. Take the right path
+1. Go to ceiling across the ladder, Firebombs
+1. Plank shield, talk to cage man
+1. Climb ladder
+1. Bone on roof
+1. Jump off to the safe cage man
+1. Carefully walk on to rock, knock the body, grab the item
+1. Climb into the cage
+
+## Cenote
+1. Talk to the guy
+1. Homeward to Shrine
+
+## Firelink Shrine
+1. GIve bone to gerat
+1. Reinforce Flask
+1. Go to undead settlement
+
+## Undead settlement
+1. Go across the bridge, out the door
+1. Jump off near end of white stone bridge to right
+1. TS under bridge
+1. Cliff Underside bonfire
+
+## Cliff Underside - Roof
+1. Out towards cliff, turn right, then turn right
+1. Shoot body grab item
+1. Up stairs pass through little shack
+1. Kill two guys
+1. Kill one more on other tower
+1. Talk to pyro guy
+1. Hand axe around corner
