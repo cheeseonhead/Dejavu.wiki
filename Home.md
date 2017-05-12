@@ -16,4 +16,4 @@
 
 [Irithyll](Irithyll)
 
-[Anor Londor](Anor-Londor)
+[Anor Londo](Anor-Londo)
