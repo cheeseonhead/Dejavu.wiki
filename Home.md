@@ -19,3 +19,5 @@
 [Anor Londo](Anor-Londo)
 
 [Irithyll dungeon](Irithyll-dungeon)
+
+[Profaned Capital](Profaned-Capital)
