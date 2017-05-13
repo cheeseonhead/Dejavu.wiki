@@ -21,3 +21,5 @@
 [Irithyll dungeon](Irithyll-dungeon)
 
 [Profaned Capital](Profaned-Capital)
+
+[Consumed King's Garden](Consumed-King's-Garden)
