@@ -25,3 +25,5 @@
 [Consumed King's Garden](Consumed-King's-Garden)
 
 [Untended Graves](Untended-Graves)
+
+[Lothic Castle](Lothic-Castle)
