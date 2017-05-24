@@ -29,3 +29,5 @@
 [Lothic Castle](Lothic-Castle)
 
 [Grand Archives](Grand-Archives)
+
+[Archdragon Peak](Archdragon-Peak)
