@@ -21,6 +21,7 @@
 1. Item on right
 1. Kill abyss beast
 1. Lizard
+1. (Grab Ring+1)
 1. Blackbomb on roof
 1. Item where the two archers are
 
@@ -31,7 +32,7 @@
 1. Eagle kite shield
 1. Kill bomb guy
 1. Clear room using lure method
-1. Cell key, Estus Shard, Item under stairs
+1. Cell key, Estus Shard, Item under stairs, (Ring+2)
 1. Go back up, right path, green blossom, Astora Sword
 
 ## Tower on the wall
