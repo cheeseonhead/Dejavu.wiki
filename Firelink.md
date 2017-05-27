@@ -7,6 +7,7 @@
 1. Jump for Shard
 1. Plunge for Firebombs
 1. Kill Gundyr
+1. (Grab Ring+2)
 
 ## Firelink Frontyard
 1. Broken Straight
