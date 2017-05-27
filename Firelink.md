@@ -3,6 +3,7 @@
 1. Soul to right
 1. Flask
 1. Kill Lizard and one soul
+1. (Grab Ring+1)
 1. Jump for Shard
 1. Plunge for Firebombs
 1. Kill Gundyr
