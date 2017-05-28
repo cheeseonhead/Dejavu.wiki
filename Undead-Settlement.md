@@ -17,6 +17,7 @@
 
 ## Firelink Shrine
 1. Shrine, Yoel
+1. Die Once, show stats
 1. Hollow 16
 1. Faith - 12, Strength - 14, Intelligence - 10
 1. Die once more
